@@ -1,0 +1,30 @@
+:host:not(.active-btn):focus-visible {
+  background-color: var(--btn-hover-color);
+}
+:host:focus-visible {
+  outline: 2px solid var(--btn-color);
+  outline-offset: 2px;
+  color:var(--neutral-0) 
+}
+:host:not(.active-btn):hover {
+  color:var(--neutral-0);
+  cursor: pointer;
+  background-color: var(--btn-hover-color);
+}
+
+:host.remove-btn:hover ,
+:host.remove-btn:focus-visible{
+  background-color: var(--btn-color);
+  color:var(--neutral-0)
+}
+:host {
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+  background-color: var(--main-color);
+  border-radius: 10000px;
+  padding: 0.5em 1.3em;
+}
+
+:host.active-btn{
+  color:var(--neutral-0)
+}

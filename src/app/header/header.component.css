@@ -1,0 +1,39 @@
+:host {
+  background-color: var(--main-color);
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  border-radius: 0.9em;
+  padding: 0.6em;
+  align-items: center;
+  box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.2);
+}
+
+img {
+  width: 1.5em;
+}
+
+.dark-light-mode {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 3em;
+  height: 3em;
+  border-radius: 0.7em;
+  border: none;
+  background-color: var(--mode-color);
+}
+
+.dark-light-mode:focus-visible {
+  outline: 2px solid var(--btn-color);
+  outline-offset: 2px;
+  background-color: var(--btn-hover-color);
+}
+.dark-light-mode:hover {
+  cursor: pointer;
+  background-color: var(--btn-hover-color);
+}
+
+svg > path {
+  fill: var(--text-color);
+}

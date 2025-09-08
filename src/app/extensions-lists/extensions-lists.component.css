@@ -1,0 +1,43 @@
+.upper{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.upper h1{
+    letter-spacing: -1px;
+    color: var(--text-color);
+}
+
+.btns{
+    display: flex;
+    gap: .5em;
+}
+
+.lower{
+    margin-top: 2em;
+    display: grid;
+    gap: .8em;
+    grid-template-columns: repeat(auto-fill,minmax(300px,1fr));
+}
+
+.active-btn{
+    background-color: var(--btn-color) ;
+}
+
+@media (max-width:700px) {
+    .upper h1{
+        scale: .9;
+    }
+    .upper{
+        text-align: center;
+        display: block;
+    }
+    .btns{
+        margin-top: 1em;
+        justify-content: center;
+    }
+    .btns button{
+        padding: 0.5em 1.5em;
+    }
+}

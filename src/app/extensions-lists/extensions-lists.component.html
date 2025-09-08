@@ -1,0 +1,18 @@
+<div class="container">
+  <div class="upper">
+    <h1>Extensions List</h1>
+    <div class="btns">
+      <button appButton (click)="onClick(0)" [class.active-btn]="activeBtn===0">All</button>
+      <button appButton (click)="onClick(1)" [class.active-btn]="activeBtn===1">Active</button>
+      <button appButton (click)="onClick(2)"[class.active-btn]="activeBtn===2">Inactive</button>
+    </div>
+  </div>
+  <div class="lower">
+    @for(extension of extns;track extension.name){
+    <app-extension [extension]="extension" (removeExtension)="onRemoveExtension($event)"/>
+    }
+  </div>
+  @if(selectedExtension){
+    <app-model [extension]="selectedExtension"  (cancel)="onCancel()"/>
+  }
+</div>

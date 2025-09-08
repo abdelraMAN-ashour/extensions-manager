@@ -1,0 +1,12 @@
+<div class="overlayer" (click)="onCancel()"></div>
+<div class="model">
+    <div class="info">
+        <img [src]="imgSrc" />
+        <h1>{{ extension().name }}</h1>
+        <p>Do you want to remove this extension</p>
+    </div>
+  <div class="btns">
+    <button appButton class="remove remove-btn" (click)="onRemoveExtension()">Remove</button>
+    <button appButton class="cancel" (click)="onCancel()">cancel</button>
+  </div>
+</div>

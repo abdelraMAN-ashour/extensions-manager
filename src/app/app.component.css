@@ -1,0 +1,14 @@
+.container{
+    width: 80%;
+    margin: 1.5em auto;
+    min-height: 100vh;
+}
+app-header{
+    margin-bottom: 2em;
+}
+
+@media (max-width:500px) {
+    .container{
+        width: 90%;
+    }
+}

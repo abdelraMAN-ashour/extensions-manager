@@ -1,0 +1,64 @@
+.upper {
+  color: var(--text-color);
+  display: flex;
+  gap: 1em;
+  margin-bottom: 2em;
+  justify-content: space-between;
+}
+.upper p {
+  color: var(--p-color);
+  margin-top: 0.5em;
+  font-size: 0.8rem;
+}
+
+.lower {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+}
+
+.lower .btn {
+  padding: 0.2em;
+  display: flex;
+  align-items: center;
+  width: 3em;
+  height: 1.6em;
+  border-radius: 1000em;
+  border: none;
+  background-color: var(--neutral-300);
+  transition: background-color 0.2s ease-in;
+}
+
+
+.lower .btn:focus-visible{
+    outline: 2px solid var(--btn-color);
+    outline-offset: 1.5px;
+}
+
+.lower .active-btn {
+  background-color: var(--btn-color) ;
+}
+.active-circle {
+  transform: translateX(100%);
+}
+
+.circle {
+  left: 0%;
+  transition: all 0.2s ease-in;
+  position: relative;
+  background-color: white;
+  height: 1.3em;
+  width: 1.3em;
+  border-radius: 50%;
+}
+
+:host {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: var(--main-color);
+  border: 2px solid var(--border-color);
+  border-radius: 1em;
+  padding: 1em;
+}
+

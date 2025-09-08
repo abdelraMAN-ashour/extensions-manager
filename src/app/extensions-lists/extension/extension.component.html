@@ -1,0 +1,15 @@
+<div class="upper">
+    <div class="icon">
+        <img [src]="imgSrc()">
+    </div>
+    <div class="text">
+        <h3>{{extension().name}}</h3>
+        <p>{{extension().description}}</p>
+    </div>
+</div>
+<div class="lower">
+    <button appButton class="remove-btn" (click)="onRemove()">Remove</button>
+    <button (click)="onClick()" class="btn" [class.active-btn]="activeBtn">
+        <div class="circle" [class.active-circle]="activeBtn"></div>
+    </button>
+</div>
